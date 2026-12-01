@@ -1,0 +1,19 @@
+# Troque pelo "Reference ID" do SEU projeto (Supabase → Project Settings → General).
+project_id = "SEU_PROJECT_REF"
+
+# Todas as funções validam o login por conta própria (getUser + papéis), por isso verify_jwt = false
+# (evita erro 401 com as chaves novas "sb_publishable_...").
+[functions.chat-financial]
+verify_jwt = false
+
+[functions.create-user]
+verify_jwt = false
+
+[functions.list-users]
+verify_jwt = false
+
+[functions.manage-user]
+verify_jwt = false
+
+[functions.delete-user]
+verify_jwt = false

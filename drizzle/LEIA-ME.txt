@@ -1,0 +1,3 @@
+Esta pasta (Drizzle) só funcionava dentro do Lovable (usa a variável LOVABLE_DB_MIGRATION_URL).
+As tabelas dela (cartoes, orcamentos) agora estão em supabase/migrations/20260401000001_tabelas_faltantes.sql,
+que o Supabase executa normalmente. NÃO é preciso rodar o Drizzle.
