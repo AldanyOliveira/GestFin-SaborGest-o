@@ -1,0 +1,17 @@
+# Roadmap
+- [x] Atualizar categorias e palavras-chave para clientes existentes e novos (v3: migração 20260401000002 + tela Categorias)
+- [x] Ajustar fechamento mensal e pagamento de faturas pelo chat (v3: fatura pela virada, pagamento parcial e ajustes)
+- [x] Preservar a conta indicada como MASTER e excluir as demais contas
+- [x] Permitir ao MASTER criar contas vinculadas a grupos na tela Usuários (convite e vínculo testados; conta temporária removida)
+- [x] Cartões (cadastro) + chat entende crédito/parcelado/qual cartão
+- [x] Orçamento mensal por categoria + alerta no chat
+- [x] Compromissos futuros (parcelas futuras aparecem na aba Cartões)
+- [ ] Módulo de investimentos
+- [ ] Relatório mensal em PDF
+- [ ] Cobrança dos clientes: planos mensal, semestral e anual (bloqueado: precisa plano pago Lovable para ativar Paddle)
+- [x] v3: contas fixas mensais (inclui lançamento automático no cartão)
+- [x] v3: mês/ano no Dashboard, Orçamentos e DRE; DRE com total dos cartões
+- [x] v3: dias de crédito (30→0) por login, aviso por e-mail com 5 dias, bloqueio real no banco
+- [x] v3: termos de uso v2.0 com duas confirmações e comprovação gravada pelo banco
+- [x] v3: chat sem IA externa (funciona fora do Lovable)
+- [ ] Relatório mensal em PDF por e-mail
